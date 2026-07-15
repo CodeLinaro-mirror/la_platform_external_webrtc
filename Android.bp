@@ -6440,6 +6440,8 @@ cc_library_static {
         },
     },
     visibility: [
+        "//frameworks/av/media/libeffects/preprocessing",
+        "//hardware/interfaces/audio/aidl/default/preprocessing",
         "//vendor:__subpackages__",
     ],
 }
